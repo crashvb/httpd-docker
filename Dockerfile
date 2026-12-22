@@ -21,7 +21,7 @@ RUN echo "Include vhost.d/" >> /etc/apache2/apache2.conf && \
 	mkdir --parents /etc/apache2/vhost.d/ && \
 	mv /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/000-default.conf.dist && \
 	ln --symbolic /usr/lib/cgi-bin /var/www/cgi-bin && \
-	a2enconf php8.1-fpm && \
+	a2enconf php8.5-fpm && \
 	a2enmod actions cgid proxy_fcgi rewrite setenvif ssl wsgi && \
 	a2ensite default-ssl && \
 	sed --expression="s/ssl-cert-snakeoil/httpd/g" \
